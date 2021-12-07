@@ -1,0 +1,1 @@
+[The SSL Store™ ](https://www.thesslstore.com/blog/ocsp-ocsp-stapling-ocsp-must-staple/)
